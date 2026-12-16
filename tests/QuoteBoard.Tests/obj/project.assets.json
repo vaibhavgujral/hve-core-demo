@@ -2461,11 +2461,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/hve-demo/tests/QuoteBoard.Tests/QuoteBoard.Tests.csproj",
+      "projectUniqueName": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/demo-0-start/tests/QuoteBoard.Tests/QuoteBoard.Tests.csproj",
       "projectName": "QuoteBoard.Tests",
-      "projectPath": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/hve-demo/tests/QuoteBoard.Tests/QuoteBoard.Tests.csproj",
+      "projectPath": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/demo-0-start/tests/QuoteBoard.Tests/QuoteBoard.Tests.csproj",
       "packagesPath": "/Users/vaibhavgujral/.nuget/packages/",
-      "outputPath": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/hve-demo/tests/QuoteBoard.Tests/obj/",
+      "outputPath": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/demo-0-start/tests/QuoteBoard.Tests/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/vaibhavgujral/.nuget/NuGet/NuGet.Config"
@@ -2481,8 +2481,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/hve-demo/src/QuoteBoard.Web/QuoteBoard.Web.csproj": {
-              "projectPath": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/hve-demo/src/QuoteBoard.Web/QuoteBoard.Web.csproj"
+            "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/demo-0-start/src/QuoteBoard.Web/QuoteBoard.Web.csproj": {
+              "projectPath": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/demo-0-start/src/QuoteBoard.Web/QuoteBoard.Web.csproj"
             }
           }
         }

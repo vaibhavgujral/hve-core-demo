@@ -749,11 +749,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/hve-demo/src/QuoteBoard.Web/QuoteBoard.Web.csproj",
+      "projectUniqueName": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/demo-0-start/src/QuoteBoard.Web/QuoteBoard.Web.csproj",
       "projectName": "QuoteBoard.Web",
-      "projectPath": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/hve-demo/src/QuoteBoard.Web/QuoteBoard.Web.csproj",
+      "projectPath": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/demo-0-start/src/QuoteBoard.Web/QuoteBoard.Web.csproj",
       "packagesPath": "/Users/vaibhavgujral/.nuget/packages/",
-      "outputPath": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/hve-demo/src/QuoteBoard.Web/obj/",
+      "outputPath": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/demo-0-start/src/QuoteBoard.Web/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/vaibhavgujral/.nuget/NuGet/NuGet.Config"

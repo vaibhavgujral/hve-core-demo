@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "cT2Nf/bO1SY=",
+  "dgSpecHash": "q8A0A0Jb4sY=",
   "success": true,
-  "projectFilePath": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/hve-demo/src/QuoteBoard.Web/QuoteBoard.Web.csproj",
+  "projectFilePath": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/demo-0-start/src/QuoteBoard.Web/QuoteBoard.Web.csproj",
   "expectedPackageFiles": [
     "/Users/vaibhavgujral/.nuget/packages/microsoft.applicationinsights/2.23.0/microsoft.applicationinsights.2.23.0.nupkg.sha512",
     "/Users/vaibhavgujral/.nuget/packages/microsoft.applicationinsights.aspnetcore/2.23.0/microsoft.applicationinsights.aspnetcore.2.23.0.nupkg.sha512",

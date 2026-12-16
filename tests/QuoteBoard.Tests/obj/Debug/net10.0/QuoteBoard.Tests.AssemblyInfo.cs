@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("QuoteBoard.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e5456af407e875060f1a2befadaf1fcef46d93ca")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+16024e1971912f867deebc2ad370a0c9a61640cf")]
 [assembly: System.Reflection.AssemblyProductAttribute("QuoteBoard.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("QuoteBoard.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

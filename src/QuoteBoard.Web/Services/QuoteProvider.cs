@@ -13,6 +13,9 @@ public class QuoteProvider
 
     public IReadOnlyList<string> GetAll() => Quotes;
 
+    public string GetRandomQuote() =>
+        Quotes[Random.Shared.Next(Quotes.Count)];
+
     public string GetDailyQuote(DateOnly date) =>
         Quotes[date.DayNumber % Quotes.Count];
 }

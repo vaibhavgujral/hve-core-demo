@@ -1,0 +1,4 @@
+@baseUrl = http://localhost:5000
+
+### Get a random quote
+GET {{baseUrl}}/api/quotes/random

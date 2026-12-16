@@ -12,6 +12,10 @@ public class QuoteProviderTests
         Assert.True(_sut.GetAll().Count >= 5);
 
     [Fact]
+    public void GetRandomQuote_ReturnsAQuoteFromTheCollection() =>
+        Assert.Contains(_sut.GetRandomQuote(), _sut.GetAll());
+
+    [Fact]
     public void GetDailyQuote_IsDeterministicForSameDate()
     {
         var date = new DateOnly(2026, 8, 13);

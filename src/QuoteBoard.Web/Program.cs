@@ -20,6 +20,16 @@ app.MapGet("/health", () => Results.Ok(new { status = "healthy" }));
 
 app.MapGet("/api/quotes", (QuoteProvider q) => q.GetAll());
 
+app.MapGet("/api/quotes/random", (QuoteProvider q, ILogger<Program> logger) =>
+{
+    logger.LogInformation("Handling {RouteName} request", "GetRandomQuote");
+    return Results.Ok(q.GetRandomQuote());
+})
+    .WithName("GetRandomQuote")
+    .WithSummary("Get a random quote")
+    .WithDescription("Returns one randomly selected quote.")
+    .Produces<string>(StatusCodes.Status200OK);
+
 app.MapGet("/", (QuoteProvider q, IConfiguration cfg) =>
 {
     var banner = cfg.GetValue<bool>("FEATURE_NEW_BANNER")

@@ -37,46 +37,46 @@ Add a `GET /api/quotes/search` endpoint backed by a validated, case-insensitive,
 
 ## Implementation Checklist
 
-### [ ] Implementation Phase 1: Service search and validation
+### [x] Implementation Phase 1: Service search and validation
 
 <!-- parallelizable: false -->
 
-* [ ] Step 1.1: Add search constants and `TryValidateQuery` to `QuoteProvider`
+* [x] Step 1.1: Add search constants and `TryValidateQuery` to `QuoteProvider`
   * Details: .copilot-tracking/details/2026-12-16-quote-search-details.md (Lines 12-37)
-* [ ] Step 1.2: Add `Search(string? query, int limit = DefaultLimit)` to `QuoteProvider`
+* [x] Step 1.2: Add `Search(string? query, int limit = DefaultLimit)` to `QuoteProvider`
   * Details: .copilot-tracking/details/2026-12-16-quote-search-details.md (Lines 39-60)
-* [ ] Step 1.3: Validate phase changes
+* [x] Step 1.3: Validate phase changes
   * Run `dotnet build` from `hve-demo/`
 
-### [ ] Implementation Phase 2: API endpoint
+### [x] Implementation Phase 2: API endpoint
 
 <!-- parallelizable: false -->
 
-* [ ] Step 2.1: Map `GET /api/quotes/search` in `Program.cs`
+* [x] Step 2.1: Map `GET /api/quotes/search` in `Program.cs`
   * Details: .copilot-tracking/details/2026-12-16-quote-search-details.md (Lines 66-85)
-* [ ] Step 2.2: Validate phase changes
+* [x] Step 2.2: Validate phase changes
   * Run `dotnet build` from `hve-demo/`
 
-### [ ] Implementation Phase 3: Unit tests
+### [x] Implementation Phase 3: Unit tests
 
 <!-- parallelizable: true -->
 
-* [ ] Step 3.1: Add search and validation tests to `QuoteProviderTests`
+* [x] Step 3.1: Add search and validation tests to `QuoteProviderTests`
   * Details: .copilot-tracking/details/2026-12-16-quote-search-details.md (Lines 91-112)
-* [ ] Step 3.2: Validate phase changes
+* [x] Step 3.2: Validate phase changes
   * Run `dotnet test` from `hve-demo/`
 
-### [ ] Implementation Phase 4: Final validation
+### [x] Implementation Phase 4: Final validation
 
 <!-- parallelizable: false -->
 
-* [ ] Step 4.1: Run full validation
+* [x] Step 4.1: Run full validation
   * `dotnet build` and `dotnet test` from `hve-demo/` (expect 3 existing tests plus the new ones to pass)
-* [ ] Step 4.2: Manual endpoint smoke check
+* [x] Step 4.2: Manual endpoint smoke check
   * `dotnet run --project src/QuoteBoard.Web` with `FAIL_RATE` unset, then curl `?q=fowler` (200, one result), `?q=` and `?q=a` (400 ProblemDetails), `?q=it&limit=1` (one result)
-* [ ] Step 4.3: Fix minor issues
+* [x] Step 4.3: Fix minor issues
   * Iterate on build or test failures, then re-run
-* [ ] Step 4.4: Report blocking issues
+* [x] Step 4.4: Report blocking issues
   * Document anything that needs more research; do not attempt large fixes inline
 
 ## Planning Log

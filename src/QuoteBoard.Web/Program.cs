@@ -20,6 +20,11 @@ app.MapGet("/health", () => Results.Ok(new { status = "healthy" }));
 
 app.MapGet("/api/quotes", (QuoteProvider q) => q.GetAll());
 
+app.MapGet("/api/quotes/search", (string? q, int? limit, QuoteProvider quotes) =>
+    QuoteProvider.TryValidateQuery(q, out var error)
+        ? Results.Ok(quotes.Search(q, limit ?? QuoteProvider.DefaultLimit))
+        : Results.ValidationProblem(new Dictionary<string, string[]> { ["q"] = [error!] }));
+
 app.MapGet("/", (QuoteProvider q, IConfiguration cfg) =>
 {
     var banner = cfg.GetValue<bool>("FEATURE_NEW_BANNER")

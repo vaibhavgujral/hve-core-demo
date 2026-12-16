@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("QuoteBoard.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+16024e1971912f867deebc2ad370a0c9a61640cf")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+29e8faf951f4cbbcd47898f696cdbd3de1bca111")]
 [assembly: System.Reflection.AssemblyProductAttribute("QuoteBoard.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("QuoteBoard.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

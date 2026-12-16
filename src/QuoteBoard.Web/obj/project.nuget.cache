@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "dgSpecHash": "cT2Nf/bO1SY=",
+  "success": true,
+  "projectFilePath": "/Users/vaibhavgujral/Library/CloudStorage/OneDrive-Personal/Community/2026/Omaha Azure User Group/HVE Core/Code/hve-demo/src/QuoteBoard.Web/QuoteBoard.Web.csproj",
+  "expectedPackageFiles": [
+    "/Users/vaibhavgujral/.nuget/packages/microsoft.applicationinsights/2.23.0/microsoft.applicationinsights.2.23.0.nupkg.sha512",
+    "/Users/vaibhavgujral/.nuget/packages/microsoft.applicationinsights.aspnetcore/2.23.0/microsoft.applicationinsights.aspnetcore.2.23.0.nupkg.sha512",
+    "/Users/vaibhavgujral/.nuget/packages/microsoft.applicationinsights.dependencycollector/2.23.0/microsoft.applicationinsights.dependencycollector.2.23.0.nupkg.sha512",
+    "/Users/vaibhavgujral/.nuget/packages/microsoft.applicationinsights.eventcountercollector/2.23.0/microsoft.applicationinsights.eventcountercollector.2.23.0.nupkg.sha512",
+    "/Users/vaibhavgujral/.nuget/packages/microsoft.applicationinsights.perfcountercollector/2.23.0/microsoft.applicationinsights.perfcountercollector.2.23.0.nupkg.sha512",
+    "/Users/vaibhavgujral/.nuget/packages/microsoft.applicationinsights.windowsserver/2.23.0/microsoft.applicationinsights.windowsserver.2.23.0.nupkg.sha512",
+    "/Users/vaibhavgujral/.nuget/packages/microsoft.applicationinsights.windowsserver.telemetrychannel/2.23.0/microsoft.applicationinsights.windowsserver.telemetrychannel.2.23.0.nupkg.sha512",
+    "/Users/vaibhavgujral/.nuget/packages/microsoft.extensions.logging.applicationinsights/2.23.0/microsoft.extensions.logging.applicationinsights.2.23.0.nupkg.sha512",
+    "/Users/vaibhavgujral/.nuget/packages/microsoft.win32.systemevents/6.0.0/microsoft.win32.systemevents.6.0.0.nupkg.sha512",
+    "/Users/vaibhavgujral/.nuget/packages/system.configuration.configurationmanager/6.0.0/system.configuration.configurationmanager.6.0.0.nupkg.sha512",
+    "/Users/vaibhavgujral/.nuget/packages/system.diagnostics.performancecounter/6.0.0/system.diagnostics.performancecounter.6.0.0.nupkg.sha512",
+    "/Users/vaibhavgujral/.nuget/packages/system.drawing.common/6.0.0/system.drawing.common.6.0.0.nupkg.sha512",
+    "/Users/vaibhavgujral/.nuget/packages/system.io.filesystem.accesscontrol/4.7.0/system.io.filesystem.accesscontrol.4.7.0.nupkg.sha512",
+    "/Users/vaibhavgujral/.nuget/packages/system.security.cryptography.protecteddata/6.0.0/system.security.cryptography.protecteddata.6.0.0.nupkg.sha512",
+    "/Users/vaibhavgujral/.nuget/packages/system.security.permissions/6.0.0/system.security.permissions.6.0.0.nupkg.sha512",
+    "/Users/vaibhavgujral/.nuget/packages/system.windows.extensions/6.0.0/system.windows.extensions.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
